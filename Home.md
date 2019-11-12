@@ -27,7 +27,7 @@ BaseChatItemPresenter -- родительский стандартный кла�
 
 Неподдерживаемы типы сообщений закрываются заглушкой DummyChatItemPresenter, она невидима и имеет нулевую высоту
 
-
+ChatCollectionViewLayoutModel -- вычисляется layout attributes model для конкретной ячейки 
 
 
 
